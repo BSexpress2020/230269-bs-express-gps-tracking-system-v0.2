@@ -1,0 +1,7 @@
+{
+  "name": "230269-BS Express GPS Tracking System V0.2",
+  "description": "A high-performance GPS tracking and fleet management dashboard for cargo logistics, featuring real-time route monitoring and fleet insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
